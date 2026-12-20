@@ -1,0 +1,9 @@
+{
+  "id": "dewar-shopping-list",
+  "name": "Shopping List",
+  "version": "0.2.0",
+  "minAppVersion": "1.0.0",
+  "description": "In any note with 'sort-checked: true' in its front matter, moves checked tasks below unchecked tasks among their siblings, keeping indented items inside their parent group.",
+  "author": "Glenn",
+  "isDesktopOnly": false
+}
